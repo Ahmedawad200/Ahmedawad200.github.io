@@ -1,6 +1,6 @@
 # my_protfolio
 
-A new Flutter project.
+
 
 ## Getting Started
 
